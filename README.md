@@ -50,8 +50,8 @@ Video: https://youtube.com/shorts/XyJRmVuVFco
 | Modul relay IN | ESP32 GPIO25 (aktif LOW) |
 | Modul relay VCC | 5V (VIN) |
 | Modul relay GND | GND bersama |
-| Kontak relay COM | fasa PLN |
-| Kontak relay NO | fasa stopkontak TV |
+| Kontak relay COM | fasa stopkontak TV |
+| Kontak relay NO | fasa PLN |
 | Kontak relay NC | tidak dipakai |
 | Netral PLN | netral stopkontak TV (langsung) |
 | Buzzer pasif + | ESP32 GPIO27 |
