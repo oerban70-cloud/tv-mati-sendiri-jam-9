@@ -7,6 +7,7 @@ tiap menit sebagai peringatan, jadi tidak kaget tiba-tiba. Tombol
 orang tua bisa menambah 15 menit, maksimal 2 kali semalam.
 
 Video: https://youtube.com/shorts/XyJRmVuVFco
+Video panjang: https://www.youtube.com/watch?v=23-Z9lTIkfY
 
 ## Cara kerja
 
