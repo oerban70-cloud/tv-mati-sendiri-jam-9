@@ -28,7 +28,7 @@
  *   LCD I2C    : SDA -> GPIO21, SCL -> GPIO22, VCC -> 5V (VIN), GND -> GND
  *                (alamat I2C umumnya 0x27, bus sama dengan RTC)
  *   Relay 5V   : IN -> GPIO25 (aktif LOW), VCC -> 5V (VIN), GND -> GND
- *                kontak COM-NO sebagai saklar stopkontak TV
+ *                kontak COM-NO sebagai saklar stopkontak TV (COM ke stopkontak, NO ke fasa PLN)
  *   Buzzer pasif: kaki + -> GPIO27, kaki - -> GND
  *   Tombol     : GPIO32 -> tombol -> GND (pull-up internal ESP32)
  *   Catu       : adaptor USB 5V -> VIN/GND ESP32
