@@ -6,7 +6,7 @@ saklar stopkontak TV. Lima menit sebelumnya buzzer berbunyi pendek
 tiap menit sebagai peringatan, jadi tidak kaget tiba-tiba. Tombol
 orang tua bisa menambah 15 menit, maksimal 2 kali semalam.
 
-Video: link menyusul setelah upload
+Video: https://youtube.com/shorts/XyJRmVuVFco
 
 ## Cara kerja
 
