@@ -1,4 +1,10 @@
 /*
+ * Video YouTube (Short): https://youtube.com/shorts/XyJRmVuVFco
+ * Video tutorial lengkap: https://www.youtube.com/watch?v=23-Z9lTIkfY
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
+/*
  * TV Mati Sendiri Jam 9 Malam — ESP32 + RTC DS3231 + relay
  * =========================================================
  * Anak main game lupa waktu? Alat ini memutus listrik TV tepat
